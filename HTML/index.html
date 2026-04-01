@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="/JS/index.js"></script>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <input type="text" name="" id="nome">
+    <p id="mensagemBoasVindas"></p>
+    <input type="text" name="" id="texto">
+    <input type="button" onclick="exibirMensagem()" value="Mensagem">
+
+
+    
+    <P id="elementoMudarCor">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Doloremque incidunt magnam
+        blanditiis, ea voluptas maxime nemo consequatur saepe voluptatibus, assumenda cum, iste eveniet quisquam debitis
+        similique. Sunt voluptatum natus laboriosam. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quos quod
+        laboriosam dignissimos quaerat aliquid eos dolorem, reprehenderit fugiat molestias magni facilis, ullam
+        repudiandae culpa fugit expedita nisi suscipit est hic.</P>
+    <input type="button" value="Mudar de Cor InFIliz" onclick="mudarCor()">
+
+
+    <div class="container">
+        <h1>Cliques: <span id="contadorCliques">0</span></h1>
+        <button onclick="contarCliques()">Clique aqui!</button>
+    </div>
+<br>
+
+
+
+<div>
+    <h1>Calculadora:</h1>
+    <input type="number" size="2" id="x" placeholder="Escolha um número"><br>
+    <input type="number" size="2" id="y" placeholder="Escolha um número"><br>
+    <input type="button" value="+" onclick="soma()">
+    <input type="button" value="-" onclick="subtracao()">
+    <input type="button" value="/" onclick="divisao()">
+    <input type="button" value="*" onclick="multiplicacao()">
+    
+    <h2>Resultado <span id="resultado">0</span></h2>
+
+</div>
+</body>
+
+</html>
